@@ -1,0 +1,26 @@
+{
+  "skill_name": "spec-app",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "I want to build a little app that helps me track what movies I've watched and rate them. Just for me, nothing fancy. I'm not a coder at all.",
+      "expected_output": "Skill interviews user, calibrates to project size, asks about features (watch list, ratings, etc.), produces a CLAUDE.md and opening prompt. Should ask about explicit exclusions (no accounts, no sharing, no recommendations engine). Should stay conversational and non-technical.",
+      "files": [],
+      "assertions": []
+    },
+    {
+      "id": 2,
+      "prompt": "I want to make an app for my whole team at work — maybe 10-15 people — to submit their weekly status updates and I can see them all in one place. Probably a week or two of work.",
+      "expected_output": "Skill should flag multi-user complexity (login/accounts needed), route to full track, and produce appropriate CLAUDE.md and prompt. Should warn that this template is designed for single-user local apps and that multi-user apps add significant complexity. Should still complete if user wants to proceed.",
+      "files": [],
+      "assertions": []
+    },
+    {
+      "id": 3,
+      "prompt": "quick question — i want to make a tiny script that just renames files in a folder based on a pattern. probably 30 mins of work tops",
+      "expected_output": "Skill should route to short track (1 day or less), only ask Sections 1 and 2, produce a minimal CLAUDE.md (no Structure/Commands/Verification placeholders), and a lean opening prompt. Should not waste time on full 5-section interview for a 30-minute script.",
+      "files": [],
+      "assertions": []
+    }
+  ]
+}
